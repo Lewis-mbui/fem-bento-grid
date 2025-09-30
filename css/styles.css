@@ -22,7 +22,7 @@
   --clr-neutral-100: hsl(0, 0%, 100%);
   --clr-neutral-700: hsl(0, 0%, 7%);
 
-  --ff-primary: 'DM Sans' sans-serif;
+  --ff-primary: 'DM Sans', sans-serif;
 
   --fw-regular: 400;
   --fw-semibold: 500;
@@ -97,4 +97,20 @@ svg {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* TYPOGRAPHY */
+body {
+  font-family: var(--ff-primary);
+  font-size: var(--fs-body);
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: var(--fw-semibold);
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: var(--fw-semibold);
 }
