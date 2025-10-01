@@ -127,15 +127,15 @@ p {
   border-radius: .5rem;
 }
 
-/* AI ARTCILE */
-.article--ai {
+/* INTRO ARTCILE */
+.article--intro {
   background-color: var(--clr-primary-400);
   color: var(--clr-neutral-100);
   text-align: center;
   padding-block: 2rem;
 }
 
-.article--ai img {
+.article--intro img {
   width: 52%;
   margin-inline: auto;
 }
