@@ -213,6 +213,25 @@ p {
   width: 58%;
 }
 
+/* GROWTH ARTICLE */
+.article--grow {
+  background-color: var(--clr-primary-400);
+  text-align: center;
+  padding-block: 1.5rem;
+}
+
+.article--grow > p {
+  color: var(--clr-neutral-100);
+  font-size: 1.8rem;
+  line-height: 1;
+  margin-top: 2rem;
+}
+
+.article--grow > img {
+  width: 65%;
+  margin-inline: auto;
+}
+
 /* UTILITY CLASSES */
 .text-color-accent-400 {
   color: var(--clr-accent-400);
