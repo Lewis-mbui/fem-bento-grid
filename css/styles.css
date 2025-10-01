@@ -179,6 +179,20 @@ p {
   margin-top: 1.1rem;
 }
 
+/* FOLLOWERS ARTICLE */
+.article--followers {
+  background-color: var(--clr-neutral-100);
+  padding: 1rem 0 1rem 1rem;
+}
+
+.article--followers > img {
+  width: 50%;
+}
+
+.article--followers > p {
+  margin-bottom: 1rem;
+}
+
 /* UTILITY CLASSES */
 .text-color-accent-400 {
   color: var(--clr-accent-400);
