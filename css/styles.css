@@ -171,7 +171,7 @@ p {
   grid-area: social-media;
   background-color: var(--clr-primary-300);
   text-align: center;
-  padding-block: 1.5rem;
+  padding: 1.5rem 1rem;
 }
 
 .article--social-media > img {
@@ -191,16 +191,37 @@ p {
   padding-block: 1.5rem;
 }
 
-.article--grow > p {
+.article--grow__wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.article--grow p {
   color: var(--clr-neutral-100);
   font-size: 1.5rem;
   line-height: 1;
-  margin-top: 2rem;
 }
 
-.article--grow > img {
+.article--grow img {
   width: 65%;
-  margin-inline: auto;
+}
+
+@media (min-width: 53.125em) {
+  .article--grow {
+    padding-inline: 1rem;
+  }
+
+  .article--grow img {
+  width: 65%;
+}
+
+  .article--grow__wrapper {
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+  }
 }
 
 /* FOLLOWERS ARTICLE */
@@ -237,16 +258,24 @@ p {
 .article--ai-content {
   grid-area: ai-content;
   background-color: var(--clr-accent-400);
-  padding: 1.5rem 0 1.5rem 1.5rem;
+  padding: 1.5rem;
 }
 
 .article--ai-content > img {
   width: 58%;
 }
 
+@media (min-width: 53.125em) {
+  .article--ai-content > img {
+    width: 100%;
+  }
+}
+
 /* ARTICLES */
 .articles {
   display: grid;
+  max-width: 45rem;
+  margin-inline: auto;
   padding-block: 2rem;
   padding-inline: 1rem;
   gap: 1.5rem;
@@ -263,8 +292,10 @@ p {
   ;
 }
 
-@media (min-width: 50em) {
+@media (min-width: 53.125em) {
   .articles {
+    max-width: 70rem;
+    margin-inline: auto;
     grid-template-areas: 
     'create intro intro social-media'
     'create platforms schedule social-media'
