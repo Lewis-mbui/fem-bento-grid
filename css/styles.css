@@ -129,6 +129,7 @@ p {
 
 /* INTRO ARTCILE */
 .article--intro {
+  grid-area: intro;
   background-color: var(--clr-primary-400);
   color: var(--clr-neutral-100);
   text-align: center;
@@ -142,6 +143,7 @@ p {
 
 /* PLATFORMS ARTICLE */
 .article--platforms {
+  grid-area: platforms;
   background-color: var(--clr-neutral-100);
   padding: 1rem .8rem;
 }
@@ -155,6 +157,7 @@ p {
 
 /* SCHEDULE ARTICLE */
 .article--schedule {
+  grid-area: schedule;
   background-color: var(--clr-accent-400);
   padding: 1rem 0 0 1rem;
 }
@@ -165,6 +168,7 @@ p {
 
 /* SOCIAL MEDIA ARTICLE */
 .article--social-media {
+  grid-area: social-media;
   background-color: var(--clr-primary-300);
   text-align: center;
   padding-block: 1.5rem;
@@ -179,8 +183,29 @@ p {
   margin-top: 1.1rem;
 }
 
+/* GROWTH ARTICLE */
+.article--grow {
+  grid-area: grow;
+  background-color: var(--clr-primary-400);
+  text-align: center;
+  padding-block: 1.5rem;
+}
+
+.article--grow > p {
+  color: var(--clr-neutral-100);
+  font-size: 1.5rem;
+  line-height: 1;
+  margin-top: 2rem;
+}
+
+.article--grow > img {
+  width: 65%;
+  margin-inline: auto;
+}
+
 /* FOLLOWERS ARTICLE */
 .article--followers {
+  grid-area: followers;
   background-color: var(--clr-neutral-100);
   padding: 1rem 0 1rem 1rem;
 }
@@ -199,6 +224,7 @@ p {
 
 /* CREATE POST ARTICLE */
 .article--create {
+  grid-area: create;
   background-color: var(--clr-accent-300);
   padding: 1.4rem 0 1.9rem 1.2rem;
 }
@@ -209,6 +235,7 @@ p {
 
 /* AI CONTENT ARTICLE */
 .article--ai-content {
+  grid-area: ai-content;
   background-color: var(--clr-accent-400);
   padding: 1.5rem 0 1.5rem 1.5rem;
 }
@@ -217,31 +244,34 @@ p {
   width: 58%;
 }
 
-/* GROWTH ARTICLE */
-.article--grow {
-  background-color: var(--clr-primary-400);
-  text-align: center;
-  padding-block: 1.5rem;
-}
-
-.article--grow > p {
-  color: var(--clr-neutral-100);
-  font-size: 1.5rem;
-  line-height: 1;
-  margin-top: 2rem;
-}
-
-.article--grow > img {
-  width: 65%;
-  margin-inline: auto;
-}
-
 /* ARTICLES */
 .articles {
   display: grid;
   padding-block: 2rem;
   padding-inline: 1rem;
   gap: 1.5rem;
+
+  grid-template-areas: 
+    'intro'
+    'platforms'
+    'schedule'
+    'social-media'
+    'grow'
+    'followers'
+    'create'
+    'ai-content'
+  ;
+}
+
+@media (min-width: 50em) {
+  .articles {
+    grid-template-areas: 
+    'create intro intro social-media'
+    'create platforms schedule social-media'
+    'ai-content platforms schedule social-media'
+    'ai-content followers grow grow'
+  ;
+  }
 }
 
 /* UTILITY CLASSES */
